@@ -2,7 +2,7 @@
 
 **Entry-level Application Security / VAPT Analyst | Hyderabad, India**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](www.linkedin.com/in/sai-srinivas-sindula)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-srinivas-sindula/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-212C42?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/saisrinivas2001?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=7f5c90184ce2&utm_source=copy&share_date=2026-12-06&sharerId=6583f01e627af52ac8183372)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](mailto:sindulasaisrinivas@email.com)
 
@@ -68,4 +68,4 @@ I am currently looking for a **Security Analyst / Application Security / VAPT** 
 ---
 
 ## Contact
-Email: sindulasaisrinivas@gmail.com | LinkedIn: [www.linkedin.com/in/sai-srinivas-sindula](www.linkedin.com/in/sai-srinivas-sindula)
+Email: sindulasaisrinivas@gmail.com | LinkedIn: [https://www.linkedin.com/in/sai-srinivas-sindula/](https://www.linkedin.com/in/sai-srinivas-sindula/)
